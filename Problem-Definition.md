@@ -56,7 +56,7 @@ Design a semi automatic gaming bot machine,which is a rectangular game set up wi
 |4.|sound for indication|
 
 Problem defination:1.4
-Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls.Gaming bot should be around 30*40cm^2,weight should not exceed 2.5kg,a single player must be provided with 1 ball with 3 trials.And the budget must be under rs.7000
+Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls.Gaming bot should be around 30*40cm^2,weight should not exceed 2.5kg,a single player must be provided with 1 ball with 3 trials.And the budget must be under rs.7000.Digital sreen to display the score,where sound is used for indication and light must be used for no. of trails as well for striking of the ball and provided with vedio through which instruction are given to the player to play.
 
 
 
