@@ -14,7 +14,7 @@
 |9.|How to display the score?|using digital screen|function|
 |10.|how many balls can be launched at a time?|1|Constraints|
 |11.|How many trials are provided to the user?|3|Constarints|
-|12.|What is the need of lights?|When ball strike to a striker the light blinks |Functions|
+|12.|What is the need of lights?|when a ball strikes to a striker light blinks  |Functions|
 |13.|What are the other features required?|vedio instruction to play,indication for no. of trials|functions|
 |14.|What is the outlook of the game setup?|asthetic|Objectives|
 |15.|what should be the shape of the game setup?|Rectangle|Objective|
