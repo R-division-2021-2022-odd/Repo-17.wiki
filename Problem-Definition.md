@@ -14,31 +14,13 @@
 |9.|How to display the score?|using digital screen|function|
 |10.|how many balls can be launched at a time?|1|Constraints|
 |11.|How many trials are provided to the user?|3|Constarints|
-|12.|What kind of light to be used?|LED lights|Functions|
-|13.|What are the other features required?|Laucnher,Springs,Rotating device,sensors,strings,striker,stepper motor|functions|
+|12.|What is the need of lights? When ball strike to a striker the light blinks |Functions|
+|13.|What are the other features required?|strike should have sensorthe ball,|functions|
 |14.|What is the outlook of the game setup?|asthetic|Objectives|
 |15.|what should be the shape of the game setup?|Rectangle|Objective|
 |16.|What should be the indication of the strikes?|Produce the sound using speakers|Functions|
 
-## 1.2 Identify Constraints
-|Sl no.|Constaints|
-|------|----------|
-|1.|Weight of the machine around 2.5kg|
-|2.|size-30*40|
-|3.|cost-max.7000|
-|4.|1 player at a time|
-|5.|1 ball to be launched at a time|
-|6.|3 trials to be provided to the user|
-
-## 1.3 Identify Functions
-|sl no.|Functions|
-|------|---------|
-|1.|Digital screen to be displayed|
-|2.|LED lights to be inserted|
-|3.|launcher,springs,roatating device,sensors,strings,stepper motor|
-|4.|sound speakers must be installed|
-
-## 1.4 Identify Objectives
+## 1.2 Identify Objectives
 |sl no.|Objectives|
 |------|----------|
 |1.|Machine should be semi automatic|
@@ -47,6 +29,37 @@
 |4.|User friendly|
 |5.|asthetic look|
 |6.|Rectangular game setup|
+
+Problem defination:1.2
+Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls.
+
+## 1.3 Identify Constraints
+|Sl no.|Constaints|
+|------|----------|
+|1.|Weight of the machine around 2.5kg|
+|2.|size-30*40|
+|3.|cost-max. rs.7000|
+|4.|1 player at a time|
+|5.|1 ball to be launched at a time|
+|6.|3 trials to be provided to the user|
+
+Problem defination:1.3
+Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls.Gaming bot should be around 30*40cm^2,weight should not exceed 2.5kg,a single player must be provided with 1 ball with 3 trials.And the budget must be under rs.7000
+
+
+## 1.4 Identify Functions
+|sl no.|Functions|
+|------|---------|
+|1.|Digital screen to be displayed|
+|2.|score indication|
+|3.||
+|4.|sound speakers must be installed|
+
+Problem defination:1.4
+Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls.Gaming bot should be around 30*40cm^2,weight should not exceed 2.5kg,a single player must be provided with 1 ball with 3 trials.And the budget must be under rs.7000
+
+
+
 
 
 
