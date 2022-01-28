@@ -14,11 +14,11 @@
 |9.|How to display the score?|using digital screen|function|
 |10.|how many balls can be launched at a time?|1|Constraints|
 |11.|How many trials are provided to the user?|3|Constarints|
-|12.|What is the need of lights? When ball strike to a striker the light blinks |Functions|
-|13.|What are the other features required?|strike should have sensorthe ball,|functions|
+|12.|What is the need of lights?|When ball strike to a striker the light blinks |Functions|
+|13.|What are the other features required?|vedio instruction to play,indication for no. of trials|functions|
 |14.|What is the outlook of the game setup?|asthetic|Objectives|
 |15.|what should be the shape of the game setup?|Rectangle|Objective|
-|16.|What should be the indication of the strikes?|Produce the sound using speakers|Functions|
+|16.|What should be the indication of the strikes?|sound indication|Functions|
 
 ## 1.2 Identify Objectives
 |sl no.|Objectives|
@@ -31,7 +31,7 @@
 |6.|Rectangular game setup|
 
 Problem defination:1.2
-Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls.
+Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which must be played using balls.
 
 ## 1.3 Identify Constraints
 |Sl no.|Constaints|
@@ -51,9 +51,9 @@ Design a semi automatic gaming bot machine,which is a rectangular game set up wi
 |sl no.|Functions|
 |------|---------|
 |1.|Digital screen to be displayed|
-|2.|score indication|
-|3.||
-|4.|sound speakers must be installed|
+|2.|When ball strike to a striker the light blinks|
+|3.|vedio instruction to play,indication for no. of trials|
+|4.|sound for indication|
 
 Problem defination:1.4
 Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls.Gaming bot should be around 30*40cm^2,weight should not exceed 2.5kg,a single player must be provided with 1 ball with 3 trials.And the budget must be under rs.7000
