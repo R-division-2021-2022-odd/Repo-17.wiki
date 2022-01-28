@@ -15,7 +15,10 @@
 |10.|how many balls can be launched at a time?|1|Constraints|
 |11.|How many trials are provided to the user?|3|Constarints|
 |12.|What kind of light to be used?|LED lights|Functions|
-|13.|What are the other features required?|Laucnher,Springs,Rotating device,sensors,strings|Functions|
+|13.|What are the other features required?|Laucnher,Springs,Rotating device,sensors,strings,striker,stepper motor||Functions|
 |14.|What is the outlook of the game setup?|asthetic|Objectives|
 |15.|what should be the shape of the game setup?|Rectangle|Objective|
+|16.|What should be the indication of the strikes?|Produce the sound using speakers|Functions|
+
+
 
