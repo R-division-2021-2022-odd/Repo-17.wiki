@@ -22,6 +22,7 @@
 
 ## 1.2 Identify Constraints
 |Sl no.|Constaints|
+|------|----------|
 |1.|Weight of the machine around 2.5kg|
 |2.|size-30*40|
 |3.|cost-max.7000|
@@ -31,6 +32,7 @@
 
 ## 1.3 Identify Functions
 |sl no.|Functions|
+|------|---------|
 |1.|Digital screen to be displayed|
 |2.|LED lights to be inserted|
 |3.|launcher,springs,roatating device,sensors,strings,stepper motor|
@@ -38,6 +40,7 @@
 
 ## 1.4 Identify Objectives
 |sl no.|Objectives|
+|------|----------|
 |1.|Machine should be semi automatic|
 |2.|Portable|
 |3.|Balls required|
