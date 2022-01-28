@@ -20,5 +20,30 @@
 |15.|what should be the shape of the game setup?|Rectangle|Objective|
 |16.|What should be the indication of the strikes?|Produce the sound using speakers|Functions|
 
+## 1.2 Identify Constraints
+|Sl no.|Constaints|
+|1.|Weight of the machine around 2.5kg|
+|2.|size-30*40|
+|3.|cost-max.7000|
+|4.|1 player at a time|
+|5.|1 ball to be launched at a time|
+|6.|3 trials to be provided to the user|
+
+## 1.3 Identify Functions
+|sl no.|Functions|
+|1.|Digital screen to be displayed|
+|2.|LED lights to be inserted|
+|3.|launcher,springs,roatating device,sensors,strings,stepper motor|
+|4.|sound speakers must be installed|
+
+## 1.4 Identify Objectives
+|sl no.|Objectives|
+|1.|Machine should be semi automatic|
+|2.|Portable|
+|3.|Balls required|
+|4.|User friendly|
+|5.|asthetic look|
+|6.|Rectangular game setup|
+
 
 
