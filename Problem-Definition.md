@@ -1,6 +1,8 @@
 ### GAMING BOT INFORMATION
 ## 1.Need statement:
    A game needed to be installed in the gaming centre,to learn new skills and for entertainment purpose.
+
+## 1.1 Question and answer
 |Sl no.|Questions|Answer|Objective/Function/Constraint|
 |------|---------|------|-----------------------------|
 |1.|Should the machine be semi automatic or manual?|The Machine should be semi automatic|Objective|
@@ -30,7 +32,7 @@
 |5.|asthetic look|
 |6.|Rectangular game setup|
 
-Problem defination:1.2
+# Problem defination:1.2
 Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which must be played using balls.
 
 ## 1.3 Identify Constraints
@@ -38,25 +40,26 @@ Design a semi automatic gaming bot machine,which is a rectangular game set up wi
 |------|----------|
 |1.|Weight of the machine around 2.5kg|
 |2.|size-30*40|
-|3.|cost-max. rs.7000|
+|3.|cost-max. Rs7000|
 |4.|1 player at a time|
 |5.|1 ball to be launched at a time|
 |6.|3 trials to be provided to the user|
 
-Problem defination:1.3
-Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls.Gaming bot should be around 30*40cm^2,weight should not exceed 2.5kg,a single player must be provided with 1 ball with 3 trials.And the budget must be under rs.7000
+# Problem defination:1.3
+Design a semi automatic gaming bot machine, which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls. Gaming bot should be around 30*40cm^2,weight should not exceed 2.5kg,a single player must be provided with 1 ball with 3 trials .And the budget must be under Rs.7000
 
 
 ## 1.4 Identify Functions
 |sl no.|Functions|
 |------|---------|
 |1.|Digital screen to be displayed|
-|2.|When ball strike to a striker the light blinks|
-|3.|vedio instruction to play,indication for no. of trials|
-|4.|sound for indication|
+|2.|indicate the striking of ball|
+|3.|vedio instruction to play|
+|4.|indication for no. of trials|
+|5.|sound for indication|
 
-Problem defination:1.4
-Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls.Gaming bot should be around 30*40cm^2,weight should not exceed 2.5kg,a single player must be provided with 1 ball with 3 trials.And the budget must be under rs.7000.Digital sreen to display the score,where sound is used for indication and light must be used for no. of trails as well for striking of the ball and provided with vedio through which instruction are given to the player to play.
+# Problem defination:1.4
+Design a semi automatic gaming bot machine ,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls .Gaming bot should be around 30*40cm^2 ,weight should not exceed 2.5kg ,a single player must be provided with 1 ball with 3 trials .And the budget must be under RS7000.Digital screen to display the score, where sound is used for indication and light must be used for no. of trails as well for striking of the ball and provided with video through which instruction are given to the player to play.
 
 
 
