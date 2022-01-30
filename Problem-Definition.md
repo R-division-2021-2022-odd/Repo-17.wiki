@@ -1,4 +1,4 @@
-### GAMING BOT INFORMATION
+# GAMING BOT INFORMATION
 ## 1.Need statement:
    A game needed to be installed in the gaming centre,to learn new skills and for entertainment purpose.
 
@@ -32,7 +32,7 @@
 |5.|asthetic look|
 |6.|Rectangular game setup|
 
-# Problem defination:1.2
+###  Problem defination:1.2
 Design a semi automatic gaming bot machine,which is a rectangular game set up with a asthetic look being user friendly and portable and which must be played using balls.
 
 ## 1.3 Identify Constraints
@@ -45,7 +45,7 @@ Design a semi automatic gaming bot machine,which is a rectangular game set up wi
 |5.|1 ball to be launched at a time|
 |6.|3 trials to be provided to the user|
 
-# Problem defination:1.3
+###  Problem defination:1.3
 Design a semi automatic gaming bot machine, which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls. Gaming bot should be around 30*40cm^2,weight should not exceed 2.5kg,a single player must be provided with 1 ball with 3 trials .And the budget must be under Rs.7000
 
 
@@ -58,7 +58,7 @@ Design a semi automatic gaming bot machine, which is a rectangular game set up w
 |4.|indication for no. of trials|
 |5.|sound for indication|
 
-# Problem defination:1.4
+### Problem defination:1.4
 Design a semi automatic gaming bot machine ,which is a rectangular game set up with a asthetic look being user friendly and portable and which required balls .Gaming bot should be around 30*40cm^2 ,weight should not exceed 2.5kg ,a single player must be provided with 1 ball with 3 trials .And the budget must be under RS7000.Digital screen to display the score, where sound is used for indication and light must be used for no. of trails as well for striking of the ball and provided with video through which instruction are given to the player to play.
 
 
