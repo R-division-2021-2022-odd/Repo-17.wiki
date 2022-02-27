@@ -39,7 +39,7 @@
 # Bill of Materials
 ![motor bill of materials](https://user-images.githubusercontent.com/98402719/155880755-6a40fdf2-b7b3-4f79-89b9-e6b851b13cbf.png)
 
-# Chasis
+# Chasis of Gameplay Unit
 ![Autodesk Inventor Professional 2022 27-02-2022 17_14_45 (2)](https://user-images.githubusercontent.com/97661011/155885637-13073e47-d132-4fdb-baac-8217382abd3e.png)
 ![Autodesk Inventor Professional 2022 27-02-2022 17_33_30 (2)](https://user-images.githubusercontent.com/97661011/155885661-00bcd61a-8bd2-4dcb-8980-4c85f1bdd96f.png)
 
