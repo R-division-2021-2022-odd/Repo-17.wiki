@@ -44,6 +44,11 @@
 ![Autodesk Inventor Professional 2022 27-02-2022 17_33_30 (2)](https://user-images.githubusercontent.com/97661011/155885661-00bcd61a-8bd2-4dcb-8980-4c85f1bdd96f.png)
 
 # Bill of Materials
+![Bill of materials - Word 27-02-2022 19_43_40 (2)](https://user-images.githubusercontent.com/97661011/155885979-9dd71288-3100-49a8-87fa-94d4efe30bc0.png)
+
+# Indication Unit
+![image](https://user-images.githubusercontent.com/97661011/155886273-a18e9826-beec-4a45-b4ba-b3b9a231e347.png)
+
 
 
 
