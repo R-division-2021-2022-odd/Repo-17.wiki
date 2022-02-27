@@ -47,6 +47,7 @@
 ![Bill of materials - Word 27-02-2022 19_43_40 (2)](https://user-images.githubusercontent.com/97661011/155885979-9dd71288-3100-49a8-87fa-94d4efe30bc0.png)
 
 # Indication Unit
+# Circuit Diagram
 ![image](https://user-images.githubusercontent.com/97661011/155886273-a18e9826-beec-4a45-b4ba-b3b9a231e347.png)
 
 
