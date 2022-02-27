@@ -1,4 +1,4 @@
-# 3D models
+## # 3D models
 ## Gameplay unit
 ### Slider
 ![](https://i.ibb.co/hc1QV73/slider.png)
@@ -12,3 +12,6 @@
 
 # Bill of materials
 ![](https://i.ibb.co/9vGz2Hd/bill-2.png)
+
+# 
+![flipper](https://user-images.githubusercontent.com/98402719/155880566-c663db8c-3847-42ef-bee6-c5ee4d67d834.png)
