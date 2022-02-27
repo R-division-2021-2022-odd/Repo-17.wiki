@@ -23,7 +23,7 @@
 ![flipper bill of materials](https://user-images.githubusercontent.com/98402719/155880645-a948a3ee-c612-42c2-8754-bd285f22abf9.png)
 
 
-# Motors
+# Rotator
 ![motor p1](https://user-images.githubusercontent.com/98402719/155880672-22e20ba3-7c33-48f0-9c53-96f596acc008.png)
 ![motor p2](https://user-images.githubusercontent.com/98402719/155880681-59cd5e96-86bc-4077-9c83-6a824ae918b2.png)
 
@@ -32,7 +32,7 @@
 ![motor circuit](https://user-images.githubusercontent.com/98402719/155880698-37017fb2-6640-4dba-9066-4d6fbc5b6b31.png)
 
 
-# Motor flowchart
+# Rotator flowchart
 ![motor flowchart](https://user-images.githubusercontent.com/98402719/155880731-8a63246a-47cf-4a14-9bf6-56804456aa57.png)
 
 
