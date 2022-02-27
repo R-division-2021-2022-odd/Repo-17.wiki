@@ -15,3 +15,27 @@
 
 # Flippers
 ![flipper](https://user-images.githubusercontent.com/98402719/155880566-c663db8c-3847-42ef-bee6-c5ee4d67d834.png)
+
+# Flipper flowchart
+![flipper flowchart](https://user-images.githubusercontent.com/98402719/155880627-1c7dd989-60eb-4e36-a211-648d58b15d8e.png)
+
+# Bill of Materials
+![flipper bill of materials](https://user-images.githubusercontent.com/98402719/155880645-a948a3ee-c612-42c2-8754-bd285f22abf9.png)
+
+
+# Motors
+![motor p1](https://user-images.githubusercontent.com/98402719/155880672-22e20ba3-7c33-48f0-9c53-96f596acc008.png)
+![motor p2](https://user-images.githubusercontent.com/98402719/155880681-59cd5e96-86bc-4077-9c83-6a824ae918b2.png)
+
+
+# circuit
+![motor circuit](https://user-images.githubusercontent.com/98402719/155880698-37017fb2-6640-4dba-9066-4d6fbc5b6b31.png)
+
+
+# Motor flowchart
+![motor flowchart](https://user-images.githubusercontent.com/98402719/155880731-8a63246a-47cf-4a14-9bf6-56804456aa57.png)
+
+
+# Bill of Materials
+![motor bill of materials](https://user-images.githubusercontent.com/98402719/155880755-6a40fdf2-b7b3-4f79-89b9-e6b851b13cbf.png)
+
