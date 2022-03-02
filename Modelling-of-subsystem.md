@@ -29,8 +29,8 @@
 ![](https://i.ibb.co/bbSgYsD/circuit.png)
 
 #  Rotator circuit
-![motor circuit](https://user-images.githubusercontent.com/98402719/155880698-37017fb2-6640-4dba-9066-4d6fbc5b6b31.png)
-
+![stepper motor](https://user-images.githubusercontent.com/98402719/156369168-d61ee51e-00a5-44f9-a7a4-75ff50a236a9.png)
+ 
 # Bill of materials
 ![](https://i.ibb.co/9vGz2Hd/bill-2.png)
 
