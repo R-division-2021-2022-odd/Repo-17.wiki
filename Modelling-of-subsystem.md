@@ -8,7 +8,7 @@
 ![flipper](https://user-images.githubusercontent.com/98402719/155880566-c663db8c-3847-42ef-bee6-c5ee4d67d834.png)
 
 # Rotator
-![motor p1](https://user-images.githubusercontent.com/98402719/155880672-22e20ba3-7c33-48f0-9c53-96f596acc008.png)
+![rotator new](https://user-images.githubusercontent.com/98402719/156370109-8987e28d-4c29-4394-a455-06e2aad077dd.png)
 ![motor p2](https://user-images.githubusercontent.com/98402719/155880681-59cd5e96-86bc-4077-9c83-6a824ae918b2.png)
 
 # Chasis of Gameplay Unit
