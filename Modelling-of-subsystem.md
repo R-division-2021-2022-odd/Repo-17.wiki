@@ -56,6 +56,11 @@
 # Bill of materials
 ![](https://i.ibb.co/SngHNnJ/bill-3.jpg)
 
+### Sensors unit
+## Bill of materials
+![Bill of materials MADHUMATI - Word 02-03-2022 11_28_11](https://user-images.githubusercontent.com/97679939/156305125-24e01262-a5b7-483a-ad11-375f74afe24c.png)
+
+
 
 
 
