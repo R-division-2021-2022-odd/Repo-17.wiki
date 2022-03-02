@@ -4,51 +4,57 @@
 ![](https://i.ibb.co/hc1QV73/slider.png)
 ![](https://i.ibb.co/vVz15b8/launching.png)
 
-# Flowcharts
-![](https://i.ibb.co/s1Pyyxr/flowchart.png)
-
-# Circuits
-![](https://i.ibb.co/bbSgYsD/circuit.png)
-
-# Bill of materials
-![](https://i.ibb.co/9vGz2Hd/bill-2.png)
-
 # Flippers
 ![flipper](https://user-images.githubusercontent.com/98402719/155880566-c663db8c-3847-42ef-bee6-c5ee4d67d834.png)
-
-# Flipper flowchart
-![flipper flowchart](https://user-images.githubusercontent.com/98402719/155880627-1c7dd989-60eb-4e36-a211-648d58b15d8e.png)
-
-# Bill of Materials
-![flipper bill of materials](https://user-images.githubusercontent.com/98402719/155880645-a948a3ee-c612-42c2-8754-bd285f22abf9.png)
-
 
 # Rotator
 ![motor p1](https://user-images.githubusercontent.com/98402719/155880672-22e20ba3-7c33-48f0-9c53-96f596acc008.png)
 ![motor p2](https://user-images.githubusercontent.com/98402719/155880681-59cd5e96-86bc-4077-9c83-6a824ae918b2.png)
 
+# Chasis of Gameplay Unit
+![Autodesk Inventor Professional 2022 27-02-2022 17_14_45 (2)](https://user-images.githubusercontent.com/97661011/155885637-13073e47-d132-4fdb-baac-8217382abd3e.png)
+![Autodesk Inventor Professional 2022 27-02-2022 17_33_30 (2)](https://user-images.githubusercontent.com/97661011/155885661-00bcd61a-8bd2-4dcb-8980-4c85f1bdd96f.png)
 
-# circuit
-![motor circuit](https://user-images.githubusercontent.com/98402719/155880698-37017fb2-6640-4dba-9066-4d6fbc5b6b31.png)
 
+#  Slider Flowchart
+![](https://i.ibb.co/s1Pyyxr/flowchart.png)
+
+# Flipper flowchart
+![flipper flowchart](https://user-images.githubusercontent.com/98402719/155880627-1c7dd989-60eb-4e36-a211-648d58b15d8e.png)
 
 # Rotator flowchart
 ![motor flowchart](https://user-images.githubusercontent.com/98402719/155880731-8a63246a-47cf-4a14-9bf6-56804456aa57.png)
+
+# Slider Circuit
+![](https://i.ibb.co/bbSgYsD/circuit.png)
+
+#  Rotator circuit
+![motor circuit](https://user-images.githubusercontent.com/98402719/155880698-37017fb2-6640-4dba-9066-4d6fbc5b6b31.png)
+
+# Bill of materials
+![](https://i.ibb.co/9vGz2Hd/bill-2.png)
+
+# Bill of Materials
+![flipper bill of materials](https://user-images.githubusercontent.com/98402719/155880645-a948a3ee-c612-42c2-8754-bd285f22abf9.png)
 
 
 # Bill of Materials
 ![motor bill of materials](https://user-images.githubusercontent.com/98402719/155880755-6a40fdf2-b7b3-4f79-89b9-e6b851b13cbf.png)
 
-# Chasis of Gameplay Unit
-![Autodesk Inventor Professional 2022 27-02-2022 17_14_45 (2)](https://user-images.githubusercontent.com/97661011/155885637-13073e47-d132-4fdb-baac-8217382abd3e.png)
-![Autodesk Inventor Professional 2022 27-02-2022 17_33_30 (2)](https://user-images.githubusercontent.com/97661011/155885661-00bcd61a-8bd2-4dcb-8980-4c85f1bdd96f.png)
-
 # Bill of Materials
 ![Bill of materials - Word 27-02-2022 19_43_40 (2)](https://user-images.githubusercontent.com/97661011/155885979-9dd71288-3100-49a8-87fa-94d4efe30bc0.png)
 
+
 # Indication Unit
+### Score board
+![](https://i.ibb.co/svC0rbz/3D-1.jpg)
+![](https://i.ibb.co/1YV54rW/3D.jpg)
+
 # Circuit Diagram
 ![image](https://user-images.githubusercontent.com/97661011/155886273-a18e9826-beec-4a45-b4ba-b3b9a231e347.png)
+
+# Bill of materials
+![](https://i.ibb.co/SngHNnJ/bill-3.jpg)
 
 
 
