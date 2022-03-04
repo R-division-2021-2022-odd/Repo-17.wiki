@@ -17,7 +17,7 @@
 
 
 #  Slider Flowchart
-![](https://i.ibb.co/s1Pyyxr/flowchart.png)
+![](https://i.ibb.co/phbvFVX/flow-chart-new.png)
 
 # Flipper flowchart
 ![flipper flowchart](https://user-images.githubusercontent.com/98402719/155880627-1c7dd989-60eb-4e36-a211-648d58b15d8e.png)
@@ -32,7 +32,7 @@
 ![stepper motor](https://user-images.githubusercontent.com/98402719/156369168-d61ee51e-00a5-44f9-a7a4-75ff50a236a9.png)
  
 # Bill of materials
-![](https://i.ibb.co/9vGz2Hd/bill-2.png)
+![](https://i.ibb.co/5TfP4jG/bill-n.png)
 
 # Bill of Materials
 ![flipper bill of materials](https://user-images.githubusercontent.com/98402719/155880645-a948a3ee-c612-42c2-8754-bd285f22abf9.png)
