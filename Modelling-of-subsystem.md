@@ -26,10 +26,12 @@
 ![](https://i.ibb.co/phbvFVX/flow-chart-new.png)
 
 # Flipper flowchart
-![flipper flowchart](https://user-images.githubusercontent.com/98402719/155880627-1c7dd989-60eb-4e36-a211-648d58b15d8e.png)
+![flipper flowchart updated](https://user-images.githubusercontent.com/98402719/156889185-09e48959-74a0-4bea-8cf3-0b4f06e18e44.png)
+
 
 # Rotator flowchart
-![motor flowchart](https://user-images.githubusercontent.com/98402719/155880731-8a63246a-47cf-4a14-9bf6-56804456aa57.png)
+![rotator flowchart updated](https://user-images.githubusercontent.com/98402719/156889219-9c04386f-8a2e-470b-a2eb-10db00279301.png)
+
 
 # Slider Circuit
 ![](https://i.ibb.co/bbSgYsD/circuit.png)
