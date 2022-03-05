@@ -6,10 +6,16 @@
 
 # Flippers
 ![flipper](https://user-images.githubusercontent.com/98402719/155880566-c663db8c-3847-42ef-bee6-c5ee4d67d834.png)
+![flipper 1](https://user-images.githubusercontent.com/98402719/156888090-73ea21ea-7fe6-4eb5-8d91-8f22dadc6e95.png)
+![flipper 2](https://user-images.githubusercontent.com/98402719/156888103-88b0a94c-f56d-4d9b-bc36-0659890172b1.png)
+![flipper 3](https://user-images.githubusercontent.com/98402719/156888119-a6564d63-7fb8-4848-813b-6a662ff6b651.png)
+![flipper 4](https://user-images.githubusercontent.com/98402719/156888129-2bd48299-7f06-4219-9db2-535beefc0954.png)
+
 
 # Rotator
 ![rotator new](https://user-images.githubusercontent.com/98402719/156370109-8987e28d-4c29-4394-a455-06e2aad077dd.png)
-![motor p2](https://user-images.githubusercontent.com/98402719/155880681-59cd5e96-86bc-4077-9c83-6a824ae918b2.png)
+![mtr p3](https://user-images.githubusercontent.com/98402719/156887840-318bf09d-0f58-4253-bf01-f1a13c47d5d2.png)
+
 
 # Chasis of Gameplay Unit
 ![Autodesk Inventor Professional 2022 27-02-2022 17_14_45 (2)](https://user-images.githubusercontent.com/97661011/155885637-13073e47-d132-4fdb-baac-8217382abd3e.png)
