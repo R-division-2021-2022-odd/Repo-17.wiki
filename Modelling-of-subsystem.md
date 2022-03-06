@@ -73,3 +73,7 @@
 ![](https://i.pinimg.com/originals/2c/71/c4/2c71c43ac207a1303f51cf6f313cf9b7.jpg)
 ![](https://i.pinimg.com/originals/4f/ac/a2/4faca2213edbd28f4c9b8d773edbe1d7.jpg)
 
+## sensing circuit
+![](https://i.ibb.co/WgF8Znt/sense-circuit.jpg)
+
+
